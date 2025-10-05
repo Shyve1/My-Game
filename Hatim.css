@@ -1,0 +1,447 @@
+
+h1{ /* bghiti tbdel hadi choghlek hadak ghir kteb xi haja zwina*/
+    color: rgb(255, 255, 255);
+    justify-content: center;
+    display: flex;
+    border: 3px solid #131515;
+    box-shadow: 0 0 25px rgba(2, 10, 11, 0.7), 0 0 50px rgba(0, 0, 0, 0.5), 0 0 75px rgba(0, 240, 255, 0.3);
+    border-radius: 10px;
+    
+
+}
+
+.maze{ /* shuf hadi hiya dik sor li mdowar bkolxi bghiti tbdlo chkel xoghlek hadak walakin ba3d mn width w height*/
+    border: 10px solid rgb(255, 255, 255);
+    width: 1510px;
+    height: 715px;
+    border-radius: 20px;
+
+}
+
+ 
+ .wall{ /* hado lwals*/
+ width: 200px;
+ height: 10px;
+ background: rgb(255, 255, 255);
+ position: absolute;
+ left: 16px;
+ top: 190px;
+  border-radius: 20px;
+ }
+ .wall2{
+ width: 850px;
+ height: 10px;
+ background: rgb(255, 255, 255);
+ position: absolute;
+ left: 315px;
+ top: 190px;
+  border-radius: 20px;
+ }
+ .wall3{
+ width: 110px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 16px;
+ top: 260px;
+  border-radius: 20px;
+ }
+ .wall4{
+ width: 203px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 230px;
+ top: 260px;
+  border-radius: 20px;
+ }
+ .wall5{
+ width: 230px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 540px;
+ top: 260px;
+  border-radius: 20px;
+ }
+ .wall6{
+ width: 630px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 16px;
+ top: 330px;
+  border-radius: 20px;
+ }
+ .wall7{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 315px;
+ top: 190px;
+  border-radius: 20px;
+ }
+ .wall8{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 480px;
+ top: 330px;
+  border-radius: 20px;
+ }
+ .wall9{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 530px;
+ top: 190px;
+  border-radius: 20px;
+ }
+ .wall10{
+ width: 200px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 570px;
+ top: 400px;
+  border-radius: 20px;
+ }
+ .wall11{
+ width: 295px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 100px;
+ top: 400px;
+  border-radius: 20px;
+ }
+ .wall12{
+ width: 200px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 16px;
+ top: 470px;
+  border-radius: 20px;
+ }
+ .wall13{
+ width: 320px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 320px;
+ top: 470px;
+  border-radius: 20px;
+ }
+ 
+ .wall14{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 530px;
+ top: 470px;
+  border-radius: 20px;
+ }
+ .wall15{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 395px;
+ top: 400px;
+  border-radius: 20px;
+ }
+ .wall16{
+ width: 350px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 400px;
+ top: 540px;
+  border-radius: 20px;
+ }
+ .wall17{
+ width: 190px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 116px;
+ top: 540px;
+  border-radius: 20px;
+ }
+ .wall18{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 205px;
+ top: 540px;
+  border-radius: 20px;
+ }
+ .wall19{
+ width: 610px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 16px;
+ top: 610px;
+  border-radius: 20px;
+ }
+ .wall20{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 126px;
+ top: 190px;
+  border-radius: 20px;
+ }
+ 
+
+ .wall21{
+ width: 250px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 1257px;
+ top: 190px;
+  border-radius: 20px;
+ }
+ .wall22{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 1010px;
+ top: 190px;
+  border-radius: 20px;
+ }
+ .wall23{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 1400px;
+ top: 260px;
+  border-radius: 20px;
+ }
+ .wall24{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 1100px;
+ top: 260px;
+  border-radius: 20px;
+ }
+ .wall25{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 920px;
+ top: 260px;
+  border-radius: 20px;
+ }
+ .wall26{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 844px;
+ top: 330px;
+  border-radius: 20px;
+ }
+ 
+ .wall27{
+ width: 210px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 1110px;
+ top: 260px;
+  border-radius: 20px;
+ }
+ .wall28{
+ width: 298px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 1200px;
+ top: 330px;
+  border-radius: 20px;
+ }
+ .wall29{
+ width: 192px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 844px;
+ top: 330px;
+  border-radius: 20px;
+ }
+ .wall30{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 1035px;
+ top: 330px;
+  border-radius: 20px;
+ }
+ .wall31{
+ width: 480px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 934px;
+  border-radius: 20px;
+ top: 410px;}
+.wall32{
+ width: 250px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 775px;
+ top: 480px;
+ border-radius: 20px;}
+.wall33{
+ width: 125px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 1130px;
+ top: 480px;
+ border-radius: 20px;}
+.wall34{
+ width: 140px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 1360px;
+ top: 480px;
+ border-radius: 20px;}
+
+ .wall35{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 1160px;
+ top: 410px;
+  border-radius: 20px;
+ }
+ .wall36{
+ width: 280px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 1120px;
+ top: 550px;
+ border-radius: 20px;}
+.wall37{
+ width: 10px;
+ height: 80px;
+ background: white;
+ position: absolute;
+ left: 1220px;
+ top: 480px;
+  border-radius: 20px;
+ }
+ .wall38{
+ width: 620px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 880px;
+ top: 610px; border-radius: 20px;}
+ .wall39{
+ width: 280px;
+ height: 10px;
+ background: white;
+ position: absolute;
+ left: 880px;
+ top: 550px; border-radius: 20px;}
+ .wall40{
+ width: 10px;
+ height: 70px;
+ background: white;
+ position: absolute;
+ left: 1100px;
+ top: 550px;
+  border-radius: 20px;
+ }
+ .wall41{
+ width: 10px;
+ height: 420px;
+ background: white;
+ position: absolute;
+ left: 765px;
+ top: 200px;
+  border-radius: 20px;
+ }
+
+ .character1 { /* bghiti tzid tsawar 9olali 3ad zidom blha9 matbdel fihom walo*/
+  width: 45px;
+  height: 45px;
+  background: rgb(14, 83, 210);
+  border-radius: 50px;
+    position: absolute;
+    top: 120px;
+    left: 1400px;
+ }
+
+ .name1{
+    position: absolute;
+   top: -25px;
+   left: -10px;
+   color: white;
+
+ }
+
+        
+
+       
+     
+       
+ .character2 {
+  width: 45px;
+  height: 45px;
+  background: rgb(194, 12, 12);
+  border-radius: 50px;
+    position: absolute;
+    top: 120px;
+    left: 70px;
+ }
+
+ .name2{
+    position: absolute;
+   top: -25px;
+   left: 0px;
+   color: white;
+
+ }
+
+ .character3 {
+  width: 45px;
+  height: 45px;
+  background: rgb(15, 145, 8);
+  border-radius: 50px;
+    position: absolute;
+    top: 656px;
+    left: 746px;
+ }
+
+ .name3{
+    position: absolute;
+   top: -25px;
+   left: -5px;
+   color: white;
+
+ } /*Yalah hadxi li kayn db t3adeb xi haja kma t3adebt hhhh*/
+
+ 
